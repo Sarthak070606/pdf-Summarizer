@@ -233,6 +233,50 @@ def main():
     else:
         st.info("Upload a PDF file to get started.")
 
+
 if __name__ == "__main__":
     main()
+
+st.markdown("""
+<style>
+.rainbow-text {
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    background: linear-gradient(
+        90deg,
+        #ff0000,
+        #ff7f00,
+        #ffff00,
+        #00ff00,
+        #00bfff,
+        #0000ff,
+        #9400d3,
+        #ff0000
+    );
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: rainbow 5s linear infinite;
+    filter: drop-shadow(
+        0px 0px 8px rgba(255, 0, 150, 0.25)
+    );
+}
+
+@keyframes rainbow {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 300% center;
+    }
+}
+</style>
+
+<div class="rainbow-text">
+    ✨ Built with ❤️ by Sarthak Jain ✨
+</div>
+""", unsafe_allow_html=True)
 
